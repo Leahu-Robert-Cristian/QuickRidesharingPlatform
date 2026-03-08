@@ -1,0 +1,185 @@
+.account-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica', sans-serif;
+  overflow-y: auto;
+}
+
+.account-card {
+  background-color: white;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08); 
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.profile-header {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.account-profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.2);
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  background-color: #fff;
+}
+
+.profile-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.profile-header .email-text {
+  color: #bdc3c7;
+  margin: 5px 0 0 0;
+  font-size: 0.95rem;
+}
+
+.account-details {
+  padding: 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.account-details h3, .driver-status-section h3 {
+  margin-top: 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #f9f9f9;
+  font-size: 1rem;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row .label {
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.info-row .value {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.account-actions {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #fff;
+}
+
+.edit-profile-btn {
+  padding: 14px;
+  background-color: transparent;
+  border: 2px solid #3498db;
+  color: #3498db;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.edit-profile-btn:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+.logout-btn {
+  padding: 14px;
+  background-color: #fbecec;
+  color: #c0392b;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.logout-btn:hover {
+  background-color: #fadbd8;
+  color: #a93226;
+}
+
+.edit-name-input-header {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  border-bottom: 2px solid white;
+  background: transparent;
+  color: white;
+  outline: none;
+  width: 80%;
+  padding: 5px;
+}
+
+.edit-name-input-row {
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: right;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 200px;
+  color: #333;
+}
+
+.save-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.save-btn:hover { background-color: #219150; }
+
+.cancel-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.cancel-btn:hover { background-color: #7f8c8d; }
